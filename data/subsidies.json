@@ -1,23 +1,9 @@
 {
   "source": "jGrants (Jグランツ) 公開API",
   "sourceUrl": "https://www.jgrants-portal.go.jp/",
-  "updatedAt": "2026-11-28T03:10:44.654Z",
-  "count": 246,
+  "updatedAt": "2026-11-29T01:55:26.331Z",
+  "count": 245,
   "subsidies": [
-    {
-      "id": "a0WJ200000CDZzQMAX",
-      "title": "【令和８年度】二酸化炭素排出抑制対策事業費等補助金（地域再エネ水素ステーション保守点検等支援事業）",
-      "institution": "再エネ等由来水素を活用した自立・分散型エネルギーシステム構築等事業",
-      "prefecture": "全国",
-      "employeeMax": null,
-      "employeeMin": null,
-      "employeeLimitText": "従業員数の制約なし",
-      "maxAmount": 2200000,
-      "acceptanceStart": "2026-06-22T07:00:00.000Z",
-      "acceptanceEnd": "2026-11-28T09:00:00.000Z",
-      "purposes": [],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDZzQMAX"
-    },
     {
       "id": "a0WJ200000CDa1gMAD",
       "title": "令和８年度二酸化炭素排出抑制対策事業費等補助金（運輸部門等の脱炭素化に向けた先進的システム社会実装促進事業のうち、農業機械の電動化促進事業）",
@@ -1796,7 +1782,7 @@
     {
       "id": "a0WJ200000CDK76MAH",
       "title": "東京都民間事業者に係る低公害・低燃費車導入促進補助金（補助金申請）",
-      "institution": null,
+      "institution": "東京都民間所業者に係る低公害・低燃費車導入促進補助金",
       "prefecture": "東京都",
       "employeeMax": null,
       "employeeMin": null,
