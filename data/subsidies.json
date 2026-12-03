@@ -1,39 +1,9 @@
 {
   "source": "jGrants (Jグランツ) 公開API",
   "sourceUrl": "https://www.jgrants-portal.go.jp/",
-  "updatedAt": "2026-12-02T16:39:02.184Z",
-  "count": 228,
+  "updatedAt": "2026-12-03T20:56:08.805Z",
+  "count": 226,
   "subsidies": [
-    {
-      "id": "a0WJ200000CDbyjMAD",
-      "title": "令和８年度ゼロエミッション船等の導入支援事業",
-      "institution": "脱炭素成長型経済構造移行推進対策費補助金（ゼロエミッション船等の導入支援事業）",
-      "prefecture": "全国",
-      "employeeMax": null,
-      "employeeMin": null,
-      "employeeLimitText": "従業員数の制約なし",
-      "maxAmount": 0,
-      "acceptanceStart": "2026-08-24T05:00:00.000Z",
-      "acceptanceEnd": "2026-12-03T03:00:00.000Z",
-      "purposes": [
-        "equipment"
-      ],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDbyjMAD"
-    },
-    {
-      "id": "a0WfQ0000047V4oUAE",
-      "title": "「ナトリウムイオン電池に関する技術（特許）動向調査」の公募",
-      "institution": "P26002_革新型蓄電池技術開発・高度解析事業",
-      "prefecture": "全国",
-      "employeeMax": null,
-      "employeeMin": null,
-      "employeeLimitText": "従業員数の制約なし",
-      "maxAmount": 0,
-      "acceptanceStart": "2026-11-20T01:00:00.000Z",
-      "acceptanceEnd": "2026-12-03T03:00:00.000Z",
-      "purposes": [],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000047V4oUAE"
-    },
     {
       "id": "a0WJ200000CDe82MAD",
       "title": "「太陽光発電導入拡大等技術開発事業」の第3回公募",
@@ -2798,8 +2768,8 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0W2x000005iqyXEAQ"
     },
     {
-      "id": "a0WfQ000004MP0fUAG",
-      "title": "東京都生産性向上・職場環境整備等支援事業補助金　消費税仕入控除税額報告",
+      "id": "a0WfQ000004OKWLUA4",
+      "title": "東京都生産性向上・職場環境整備等支援事業補助金_消費税仕入控除税額報告",
       "institution": "東京都生産性向上・職場環境整備等支援事業補助金　消費税仕入控除税額報告",
       "prefecture": "東京都",
       "employeeMax": null,
@@ -2811,7 +2781,7 @@
       "purposes": [
         "equipment"
       ],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004MP0fUAG"
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004OKWLUA4"
     },
     {
       "id": "a0WfQ000003MWE2UAO",
