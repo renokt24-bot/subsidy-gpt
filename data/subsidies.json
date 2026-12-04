@@ -1,8 +1,8 @@
 {
   "source": "jGrants (Jグランツ) 公開API",
   "sourceUrl": "https://www.jgrants-portal.go.jp/",
-  "updatedAt": "2026-12-03T20:56:08.805Z",
-  "count": 226,
+  "updatedAt": "2026-12-04T10:34:51.386Z",
+  "count": 227,
   "subsidies": [
     {
       "id": "a0WJ200000CDe82MAD",
@@ -1399,7 +1399,7 @@
     {
       "id": "a0WJ200000CDK76MAH",
       "title": "東京都民間事業者に係る低公害・低燃費車導入促進補助金（補助金申請）",
-      "institution": "東京都民間所業者に係る低公害・低燃費車導入促進補助金",
+      "institution": null,
       "prefecture": "東京都",
       "employeeMax": null,
       "employeeMin": null,
@@ -2106,6 +2106,23 @@
         "equipment"
       ],
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY9gMAH"
+    },
+    {
+      "id": "a0WJ200000CDYefMAH",
+      "title": "観光関連事業者デジタルシフト応援事業（宿泊税システム導入改修費補助）補助金",
+      "institution": "観光関連事業者デジタルシフト応援事業",
+      "prefecture": "東京都",
+      "employeeMax": null,
+      "employeeMin": null,
+      "employeeLimitText": "従業員数の制約なし",
+      "maxAmount": 2000000,
+      "acceptanceStart": "2026-05-18T05:00:00.000Z",
+      "acceptanceEnd": "2027-03-31T08:00:00.000Z",
+      "purposes": [
+        "equipment",
+        "it"
+      ],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYefMAH"
     },
     {
       "id": "a0WfQ0000047HWTUA2",
