@@ -1,7 +1,7 @@
 {
   "source": "jGrants (Jグランツ) 公開API",
   "sourceUrl": "https://www.jgrants-portal.go.jp/",
-  "updatedAt": "2026-12-05T02:49:13.349Z",
+  "updatedAt": "2026-12-06T02:11:02.016Z",
   "count": 227,
   "subsidies": [
     {
@@ -1399,7 +1399,7 @@
     {
       "id": "a0WJ200000CDK76MAH",
       "title": "東京都民間事業者に係る低公害・低燃費車導入促進補助金（補助金申請）",
-      "institution": null,
+      "institution": "東京都民間所業者に係る低公害・低燃費車導入促進補助金",
       "prefecture": "東京都",
       "employeeMax": null,
       "employeeMin": null,
