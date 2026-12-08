@@ -1,26 +1,9 @@
 {
   "source": "jGrants (Jグランツ) 公開API",
   "sourceUrl": "https://www.jgrants-portal.go.jp/",
-  "updatedAt": "2026-12-07T02:22:18.095Z",
-  "count": 227,
+  "updatedAt": "2026-12-08T07:00:58.031Z",
+  "count": 228,
   "subsidies": [
-    {
-      "id": "a0WJ200000CDe82MAD",
-      "title": "「太陽光発電導入拡大等技術開発事業」の第3回公募",
-      "institution": "P25011_太陽光発電導入拡大等技術開発事業",
-      "prefecture": "全国",
-      "employeeMax": null,
-      "employeeMin": null,
-      "employeeLimitText": "従業員数の制約なし",
-      "maxAmount": 0,
-      "acceptanceStart": "2026-10-19T01:00:00.000Z",
-      "acceptanceEnd": "2026-12-08T03:00:00.000Z",
-      "purposes": [
-        "equipment",
-        "sales"
-      ],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDe82MAD"
-    },
     {
       "id": "a0WfQ000003zgNCUAY",
       "title": "【事前着手】令和8年度排出削減が困難な産業におけるエネルギー・製造プロセス転換支援事業（事業Ⅰ/鉄鋼）",
@@ -839,6 +822,22 @@
         "it"
       ],
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDZ2OMAX"
+    },
+    {
+      "id": "a0WfQ000004CX4LUAW",
+      "title": "「競争的な水素サプライチェーン構築に向けた技術開発事業／総合調査研究／国際園芸博覧会を活用した水素等の情報発信に関する調査研究」の公募",
+      "institution": "P23004_競争的な水素サプライチェーン構築に向けた技術開発事業",
+      "prefecture": "全国",
+      "employeeMax": null,
+      "employeeMin": null,
+      "employeeLimitText": "従業員数の制約なし",
+      "maxAmount": 0,
+      "acceptanceStart": "2026-12-08T01:00:00.000Z",
+      "acceptanceEnd": "2027-01-07T03:00:00.000Z",
+      "purposes": [
+        "sales"
+      ],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004CX4LUAW"
     },
     {
       "id": "a0WJ200000CDK7NMAX",
@@ -2622,6 +2621,20 @@
       "acceptanceEnd": "2027-03-31T14:59:00.000Z",
       "purposes": [],
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYW4MAP"
+    },
+    {
+      "id": "a0WfQ000003aZqLUAU",
+      "title": "成田空港の次代を担う若者の奨学金返還支援事業補助金",
+      "institution": "成田空港の次代を担う若者の奨学金返還支援事業補助金",
+      "prefecture": "全国",
+      "employeeMax": null,
+      "employeeMin": null,
+      "employeeLimitText": "従業員数の制約なし",
+      "maxAmount": 0,
+      "acceptanceStart": "2026-09-30T15:00:00.000Z",
+      "acceptanceEnd": "2027-03-31T14:59:00.000Z",
+      "purposes": [],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003aZqLUAU"
     },
     {
       "id": "a0WJ200000CDVm7MAH",
