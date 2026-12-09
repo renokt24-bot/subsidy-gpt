@@ -1,8 +1,8 @@
 {
   "source": "jGrants (Jグランツ) 公開API",
   "sourceUrl": "https://www.jgrants-portal.go.jp/",
-  "updatedAt": "2026-12-08T07:00:58.031Z",
-  "count": 228,
+  "updatedAt": "2026-12-09T05:23:40.591Z",
+  "count": 231,
   "subsidies": [
     {
       "id": "a0WfQ000003zgNCUAY",
@@ -580,6 +580,20 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdfpMAD"
     },
     {
+      "id": "a0WfQ000004W0x3UAC",
+      "title": "川越市住宅改修補助金",
+      "institution": "川越市住宅改修補助金",
+      "prefecture": "埼玉県",
+      "employeeMax": null,
+      "employeeMin": null,
+      "employeeLimitText": "従業員数の制約なし",
+      "maxAmount": 50000,
+      "acceptanceStart": "2026-09-30T23:45:00.000Z",
+      "acceptanceEnd": "2026-12-28T07:30:00.000Z",
+      "purposes": [],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004W0x3UAC"
+    },
+    {
       "id": "a0W2x000007CStEEAW",
       "title": "農林水産物認証取得支援事業（農家認証取得支援事業）補助金",
       "institution": null,
@@ -824,6 +838,22 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDZ2OMAX"
     },
     {
+      "id": "a0WfQ000004IHhdUAG",
+      "title": "令和８年度在宅訪問実施薬局における防犯機器等導入支援事業",
+      "institution": null,
+      "prefecture": "東京都",
+      "employeeMax": null,
+      "employeeMin": null,
+      "employeeLimitText": "従業員数の制約なし",
+      "maxAmount": 50000,
+      "acceptanceStart": "2026-12-08T15:00:00.000Z",
+      "acceptanceEnd": "2026-12-31T15:00:00.000Z",
+      "purposes": [
+        "equipment"
+      ],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004IHhdUAG"
+    },
+    {
       "id": "a0WfQ000004CX4LUAW",
       "title": "「競争的な水素サプライチェーン構築に向けた技術開発事業／総合調査研究／国際園芸博覧会を活用した水素等の情報発信に関する調査研究」の公募",
       "institution": "P23004_競争的な水素サプライチェーン構築に向けた技術開発事業",
@@ -920,6 +950,23 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDWZ9MAP"
     },
     {
+      "id": "a0WfQ000004LT4jUAG",
+      "title": "「ポスト5G情報通信システム基盤強化研究開発事業（社会課題解決に向けた量子コンピュータ次世代機開発・実証の加速）」（g12-4：ユースケース創出に向けた大型実証）の追加公募",
+      "institution": "ポスト５Ｇ情報通信システム基盤強化研究開発事業",
+      "prefecture": "全国",
+      "employeeMax": null,
+      "employeeMin": null,
+      "employeeLimitText": "従業員数の制約なし",
+      "maxAmount": 0,
+      "acceptanceStart": "2026-12-09T01:00:00.000Z",
+      "acceptanceEnd": "2027-01-25T03:00:00.000Z",
+      "purposes": [
+        "it",
+        "sales"
+      ],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004LT4jUAG"
+    },
+    {
       "id": "a0WJ200000CDYq2MAH",
       "title": "高度安全機械等導入支援補助金",
       "institution": "高度安全機械等導入支援補助金",
@@ -1006,6 +1053,20 @@
       "acceptanceEnd": "2027-01-29T08:00:00.000Z",
       "purposes": [],
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0W5h00000ZuemGEAR"
+    },
+    {
+      "id": "a0WfQ000004WLztUAG",
+      "title": "令和8年度第２回ふくいの逸品創造ファンド事業",
+      "institution": null,
+      "prefecture": "福井県",
+      "employeeMax": 300,
+      "employeeMin": null,
+      "employeeLimitText": "300名以下",
+      "maxAmount": 2000000,
+      "acceptanceStart": "2026-12-01T00:00:00.000Z",
+      "acceptanceEnd": "2027-01-29T08:00:00.000Z",
+      "purposes": [],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004WLztUAG"
     },
     {
       "id": "a0WJ200000CDYSPMA5",
@@ -1534,20 +1595,6 @@
         "worklife"
       ],
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004RFGnUAO"
-    },
-    {
-      "id": "a0WJ200000CDYvQMAX",
-      "title": "令和8年度岸和田市「市内丸ごとラボ」実証事業推進補助金",
-      "institution": "岸和田市「市内丸ごとラボ」実証事業推進補助金",
-      "prefecture": "大阪府",
-      "employeeMax": null,
-      "employeeMin": null,
-      "employeeLimitText": "従業員数の制約なし",
-      "maxAmount": 1000000,
-      "acceptanceStart": "2026-04-01T00:00:00.000Z",
-      "acceptanceEnd": "2027-02-28T08:00:00.000Z",
-      "purposes": [],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYvQMAX"
     },
     {
       "id": "a0WJ200000CDXk9MAH",
