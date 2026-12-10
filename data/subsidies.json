@@ -1,8 +1,8 @@
 {
   "source": "jGrants (Jグランツ) 公開API",
   "sourceUrl": "https://www.jgrants-portal.go.jp/",
-  "updatedAt": "2026-12-09T05:23:40.591Z",
-  "count": 231,
+  "updatedAt": "2026-12-10T09:17:13.992Z",
+  "count": 232,
   "subsidies": [
     {
       "id": "a0WfQ000003zgNCUAY",
@@ -729,6 +729,20 @@
       "acceptanceEnd": "2026-12-28T14:45:00.000Z",
       "purposes": [],
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYUQMA5"
+    },
+    {
+      "id": "a0WJ200000CDKBZMA5",
+      "title": "令和６年度　病院勤務者勤務環境改善事業・救急医療体制強化事業（実績報告）",
+      "institution": null,
+      "prefecture": "東京都",
+      "employeeMax": null,
+      "employeeMin": null,
+      "employeeLimitText": "従業員数の制約なし",
+      "maxAmount": 0,
+      "acceptanceStart": "2024-10-29T15:00:00.000Z",
+      "acceptanceEnd": "2026-12-28T14:45:00.000Z",
+      "purposes": [],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDKBZMA5"
     },
     {
       "id": "a0WJ200000CDHQZMA5",
