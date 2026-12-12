@@ -1,7 +1,7 @@
 {
   "source": "jGrants (Jグランツ) 公開API",
   "sourceUrl": "https://www.jgrants-portal.go.jp/",
-  "updatedAt": "2026-12-11T10:49:41.339Z",
+  "updatedAt": "2026-12-12T10:54:31.308Z",
   "count": 235,
   "subsidies": [
     {
@@ -3287,7 +3287,7 @@
     {
       "id": "a0WJ200000CDJWIMA5",
       "title": "申請練習用補助金【補助金の支払いはありません】",
-      "institution": null,
+      "institution": "申請練習用制度【補助金の支払いはありません】",
       "prefecture": "全国",
       "employeeMax": null,
       "employeeMin": null,
