@@ -1,71 +1,9 @@
 {
   "source": "jGrants (Jグランツ) 公開API",
   "sourceUrl": "https://www.jgrants-portal.go.jp/",
-  "updatedAt": "2026-12-13T09:00:29.762Z",
-  "count": 235,
+  "updatedAt": "2026-12-14T09:24:53.475Z",
+  "count": 234,
   "subsidies": [
-    {
-      "id": "a0WfQ000003dVevUAE",
-      "title": "GX地域共創補助金2026",
-      "institution": "令和8年度 脱炭素電源地域貢献型投資促進事業",
-      "prefecture": "全国",
-      "employeeMax": null,
-      "employeeMin": null,
-      "employeeLimitText": "従業員数の制約なし",
-      "maxAmount": 25000000000,
-      "acceptanceStart": "2026-11-09T04:00:00.000Z",
-      "acceptanceEnd": "2026-12-14T03:00:00.000Z",
-      "purposes": [],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003dVevUAE"
-    },
-    {
-      "id": "a0WJ200000CDXkTMAX",
-      "title": "令和８年度展示会出展助成事業",
-      "institution": null,
-      "prefecture": "東京都",
-      "employeeMax": null,
-      "employeeMin": null,
-      "employeeLimitText": "従業員数の制約なし",
-      "maxAmount": 1500000,
-      "acceptanceStart": "2026-11-30T15:00:00.000Z",
-      "acceptanceEnd": "2026-12-14T07:00:00.000Z",
-      "purposes": [
-        "sales"
-      ],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXkTMAX"
-    },
-    {
-      "id": "a0WfQ000003rcVFUAY",
-      "title": "経営力強化に向けた創意工夫チャレンジ促進事業助成金（賃上げ重点コース）【令和8年度第3回】",
-      "institution": "経営力強化に向けた創意工夫チャレンジ促進事業(賃上げ重点コース)",
-      "prefecture": "茨城県 / 栃木県 / 群馬県 / 埼玉県 / 千葉県 / 東京都 / 神奈川県 / 山梨県",
-      "employeeMax": null,
-      "employeeMin": null,
-      "employeeLimitText": "従業員数の制約なし",
-      "maxAmount": 6000000,
-      "acceptanceStart": "2026-11-16T00:00:00.000Z",
-      "acceptanceEnd": "2026-12-14T07:00:00.000Z",
-      "purposes": [
-        "wageup"
-      ],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003rcVFUAY"
-    },
-    {
-      "id": "a0WJ200000CDXmVMAX",
-      "title": "【令和８年度】INPIT外国出願補助金（中間手続補助）",
-      "institution": "INPIT外国出願補助金（中間手続補助）",
-      "prefecture": "全国",
-      "employeeMax": 300,
-      "employeeMin": null,
-      "employeeLimitText": "300名以下",
-      "maxAmount": 500000,
-      "acceptanceStart": "2026-04-01T01:00:00.000Z",
-      "acceptanceEnd": "2026-12-14T08:00:00.000Z",
-      "purposes": [
-        "it"
-      ],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXmVMAX"
-    },
     {
       "id": "a0WfQ000003tCA5UAM",
       "title": "⼩規模事業者持続化補助⾦＜⼀般型 災害支援枠（令和8年熊本地震）＞2次公募【商⼯会地区】",
@@ -868,6 +806,20 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004CX4LUAW"
     },
     {
+      "id": "a0WfQ000004TGALUA4",
+      "title": "R8年度第2回 インキュベーション施設支援機能強化事業助成金",
+      "institution": null,
+      "prefecture": "東京都",
+      "employeeMax": 300,
+      "employeeMin": null,
+      "employeeLimitText": "300名以下",
+      "maxAmount": 10000000,
+      "acceptanceStart": "2026-12-14T00:00:00.000Z",
+      "acceptanceEnd": "2027-01-07T14:59:00.000Z",
+      "purposes": [],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004TGALUA4"
+    },
+    {
       "id": "a0WfQ0000046M0LUAU",
       "title": "「ポスト5G情報通信システム基盤強化研究開発事業（社会課題解決に向けた量子コンピュータ次世代機開発・実証の加速）」（g12-3：ミドルウェア）の追加公募",
       "institution": "ポスト５Ｇ情報通信システム基盤強化研究開発事業",
@@ -963,6 +915,34 @@
       "acceptanceEnd": "2027-01-15T14:59:00.000Z",
       "purposes": [],
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDWZ9MAP"
+    },
+    {
+      "id": "a0WfQ000004HcxpUAC",
+      "title": "令和７年度補正グローバルサウス未来志向型共創等事業費補助金（大型実証 非ＡＳＥＡＮ加盟国：二次公募）",
+      "institution": "グローバルサウス未来志向型共創等事業費補助金",
+      "prefecture": "全国",
+      "employeeMax": null,
+      "employeeMin": null,
+      "employeeLimitText": "従業員数の制約なし",
+      "maxAmount": 4000000000,
+      "acceptanceStart": "2026-12-14T03:00:00.000Z",
+      "acceptanceEnd": "2027-01-22T03:00:00.000Z",
+      "purposes": [],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004HcxpUAC"
+    },
+    {
+      "id": "a0WfQ000004XbmTUAS",
+      "title": "【二次公募】令和7年度補正グローバルサウス未来志向型共創等事業（大型実証　ASEAN加盟国）",
+      "institution": null,
+      "prefecture": "全国",
+      "employeeMax": null,
+      "employeeMin": null,
+      "employeeLimitText": "従業員数の制約なし",
+      "maxAmount": 4000000000,
+      "acceptanceStart": "2026-12-14T03:00:00.000Z",
+      "acceptanceEnd": "2027-01-22T03:00:00.000Z",
+      "purposes": [],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004XbmTUAS"
     },
     {
       "id": "a0WfQ000004LT4jUAG",
