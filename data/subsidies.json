@@ -1,27 +1,9 @@
 {
   "source": "jGrants (Jグランツ) 公開API",
   "sourceUrl": "https://www.jgrants-portal.go.jp/",
-  "updatedAt": "2026-12-15T15:19:33.943Z",
+  "updatedAt": "2026-12-16T09:28:00.716Z",
   "count": 235,
   "subsidies": [
-    {
-      "id": "a0WfQ000003qLZhUAM",
-      "title": "「ポスト５Ｇ情報通信システム基盤強化研究開発事業／記録レス介護実現のための介護特化モデル等に関する研究開発（委託）」の公募",
-      "institution": "ポスト５Ｇ情報通信システム基盤強化研究開発事業",
-      "prefecture": "全国",
-      "employeeMax": null,
-      "employeeMin": null,
-      "employeeLimitText": "従業員数の制約なし",
-      "maxAmount": 0,
-      "acceptanceStart": "2026-11-16T01:00:00.000Z",
-      "acceptanceEnd": "2026-12-16T03:00:00.000Z",
-      "purposes": [
-        "it",
-        "sales",
-        "worklife"
-      ],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003qLZhUAM"
-    },
     {
       "id": "a0WfQ000003pvCDUAY",
       "title": "令和８年度２次公募 情報処理・サービス・製造産業事業費補助金 （重要鉱物に係るサプライチェーン強靱化事業）",
@@ -428,6 +410,24 @@
       "acceptanceEnd": "2026-12-25T14:59:00.000Z",
       "purposes": [],
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdfpMAD"
+    },
+    {
+      "id": "a0WfQ000003qLZhUAM",
+      "title": "「ポスト５Ｇ情報通信システム基盤強化研究開発事業／記録レス介護実現のための介護特化モデル等に関する研究開発（委託）」の公募",
+      "institution": "ポスト５Ｇ情報通信システム基盤強化研究開発事業",
+      "prefecture": "全国",
+      "employeeMax": null,
+      "employeeMin": null,
+      "employeeLimitText": "従業員数の制約なし",
+      "maxAmount": 0,
+      "acceptanceStart": "2026-11-16T01:00:00.000Z",
+      "acceptanceEnd": "2026-12-28T03:00:00.000Z",
+      "purposes": [
+        "it",
+        "sales",
+        "worklife"
+      ],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003qLZhUAM"
     },
     {
       "id": "a0WfQ000004W0x3UAC",
