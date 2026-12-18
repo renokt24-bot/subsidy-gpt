@@ -1,53 +1,9 @@
 {
   "source": "jGrants (Jグランツ) 公開API",
   "sourceUrl": "https://www.jgrants-portal.go.jp/",
-  "updatedAt": "2026-12-17T01:44:18.061Z",
-  "count": 230,
+  "updatedAt": "2026-12-18T00:19:52.381Z",
+  "count": 232,
   "subsidies": [
-    {
-      "id": "a0WfQ000003l4EXUAY",
-      "title": "令和８年度先端医療機器アクセラレーションプロジェクト補助事業（継続）",
-      "institution": "令和8年度先端医療機器アクセラレーションプロジェクト補助金",
-      "prefecture": "東京都",
-      "employeeMax": 300,
-      "employeeMin": null,
-      "employeeLimitText": "300名以下",
-      "maxAmount": 100000000,
-      "acceptanceStart": "2026-12-11T01:00:00.000Z",
-      "acceptanceEnd": "2026-12-17T08:00:00.000Z",
-      "purposes": [],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003l4EXUAY"
-    },
-    {
-      "id": "a0WfQ000003l0m2UAA",
-      "title": "令和８年度先端医療機器アクセラレーションプロジェクト補助事業（新規）",
-      "institution": "令和8年度先端医療機器アクセラレーションプロジェクト補助金",
-      "prefecture": "東京都",
-      "employeeMax": 300,
-      "employeeMin": null,
-      "employeeLimitText": "300名以下",
-      "maxAmount": 100000000,
-      "acceptanceStart": "2026-12-11T01:00:00.000Z",
-      "acceptanceEnd": "2026-12-17T08:00:00.000Z",
-      "purposes": [],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003l0m2UAA"
-    },
-    {
-      "id": "a0WJ200000CDX1KMAX",
-      "title": "中小企業人材確保のための奨学金返還支援事業【令和８年度企業登録】",
-      "institution": null,
-      "prefecture": "東京都",
-      "employeeMax": null,
-      "employeeMin": null,
-      "employeeLimitText": "従業員数の制約なし",
-      "maxAmount": 0,
-      "acceptanceStart": "2026-02-05T05:00:00.000Z",
-      "acceptanceEnd": "2026-12-17T08:00:00.000Z",
-      "purposes": [
-        "hire"
-      ],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDX1KMAX"
-    },
     {
       "id": "a0WJ200000CDYC7MAP",
       "title": "【令和８年度】ＰＣＢ汚染変圧器高効率化補助金",
@@ -254,7 +210,7 @@
     {
       "id": "a0WfQ0000041nyrUAA",
       "title": "令和8年度第3回 事業承継を契機とした成長支援事業(一般コース)",
-      "institution": "事業承継を契機とした成長支援事業",
+      "institution": null,
       "prefecture": "東京都",
       "employeeMax": null,
       "employeeMin": null,
@@ -268,7 +224,7 @@
     {
       "id": "a0WfQ0000041oIDUAY",
       "title": "令和8年度第3回 事業承継を契機とした成長支援事業(販路開拓コース)",
-      "institution": "事業承継を契機とした成長支援事業",
+      "institution": null,
       "prefecture": "東京都",
       "employeeMax": null,
       "employeeMin": null,
@@ -284,7 +240,7 @@
     {
       "id": "a0WJ200000CDY2TMAX",
       "title": "既存住宅流通活性化緊急促進事業",
-      "institution": "既存住宅流通活性化緊急促進事業",
+      "institution": null,
       "prefecture": "北海道 / 宮城県 / 茨城県 / 埼玉県 / 千葉県 / 東京都 / 神奈川県 / 愛知県 / 滋賀県 / 京都府 / 大阪府 / 兵庫県 / 広島県 / 福岡県 / 佐賀県",
       "employeeMax": null,
       "employeeMin": null,
@@ -643,6 +599,20 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDaTCMA1"
     },
     {
+      "id": "a0WfQ000003ePpBUAU",
+      "title": "令和８年度　東京都入退院時連携支援事業補助金",
+      "institution": null,
+      "prefecture": "東京都",
+      "employeeMax": null,
+      "employeeMin": null,
+      "employeeLimitText": "従業員数の制約なし",
+      "maxAmount": 2700000,
+      "acceptanceStart": "2026-10-14T03:00:00.000Z",
+      "acceptanceEnd": "2026-12-31T14:59:00.000Z",
+      "purposes": [],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003ePpBUAU"
+    },
+    {
       "id": "a0WJ200000CDY7KMAX",
       "title": "建築ＧＸ・ＤX推進事業（令和８年度）【代表事業者及び事業者の登録】",
       "institution": "住宅・建築物カーボンニュートラル総合推進事業",
@@ -674,23 +644,9 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDZ2OMAX"
     },
     {
-      "id": "a0WfQ000003ePpBUAU",
-      "title": "令和８年度　東京都入退院時連携支援事業補助金",
-      "institution": "東京都入退院時連携強化事業",
-      "prefecture": "東京都",
-      "employeeMax": null,
-      "employeeMin": null,
-      "employeeLimitText": "従業員数の制約なし",
-      "maxAmount": 2700000,
-      "acceptanceStart": "2026-10-14T03:00:00.000Z",
-      "acceptanceEnd": "2026-12-31T14:59:00.000Z",
-      "purposes": [],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003ePpBUAU"
-    },
-    {
       "id": "a0WfQ000004IHhdUAG",
       "title": "令和８年度在宅訪問実施薬局における防犯機器等導入支援事業",
-      "institution": "在宅訪問実施薬局における防犯機器等導入支援事業",
+      "institution": null,
       "prefecture": "東京都",
       "employeeMax": null,
       "employeeMin": null,
@@ -722,7 +678,7 @@
     {
       "id": "a0WfQ000004TGALUA4",
       "title": "R8年度第2回 インキュベーション施設支援機能強化事業助成金",
-      "institution": "インキュベーション施設支援機能強化事業",
+      "institution": null,
       "prefecture": "東京都",
       "employeeMax": 300,
       "employeeMin": null,
@@ -847,7 +803,7 @@
     {
       "id": "a0WfQ000004XbmTUAS",
       "title": "【二次公募】令和7年度補正グローバルサウス未来志向型共創等事業（大型実証　ASEAN加盟国）",
-      "institution": "【二次公募】令和7年度補正グローバルサウス未来志向型共創等事業（大型実証　ASEAN加盟国）",
+      "institution": null,
       "prefecture": "全国",
       "employeeMax": null,
       "employeeMin": null,
@@ -964,6 +920,20 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0W5h00000ZuemGEAR"
     },
     {
+      "id": "a0WfQ000004WLztUAG",
+      "title": "令和8年度第２回ふくいの逸品創造ファンド事業",
+      "institution": null,
+      "prefecture": "福井県",
+      "employeeMax": 300,
+      "employeeMin": null,
+      "employeeLimitText": "300名以下",
+      "maxAmount": 2000000,
+      "acceptanceStart": "2026-12-01T00:00:00.000Z",
+      "acceptanceEnd": "2027-01-29T08:00:00.000Z",
+      "purposes": [],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004WLztUAG"
+    },
+    {
       "id": "a0WJ200000CDYSPMA5",
       "title": "令和８年度子育て【宅配ボックス】",
       "institution": "子育て支援型共同住宅推進事業",
@@ -976,20 +946,6 @@
       "acceptanceEnd": "2027-01-29T08:00:00.000Z",
       "purposes": [],
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYSPMA5"
-    },
-    {
-      "id": "a0WfQ000004WLztUAG",
-      "title": "令和8年度第２回ふくいの逸品創造ファンド事業",
-      "institution": "令和8年度第２回　ふくいの逸品創造ファンド事業",
-      "prefecture": "福井県",
-      "employeeMax": 300,
-      "employeeMin": null,
-      "employeeLimitText": "300名以下",
-      "maxAmount": 2000000,
-      "acceptanceStart": "2026-12-01T00:00:00.000Z",
-      "acceptanceEnd": "2027-01-29T08:00:00.000Z",
-      "purposes": [],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004WLztUAG"
     },
     {
       "id": "a0WfQ000004MkbNUAS",
@@ -1022,7 +978,7 @@
     {
       "id": "a0WJ200000CDdPBMA1",
       "title": "【令和８年度】ハイブリッド及び天然ガストラック・バス導入支援事業（環境配慮型先進トラック・バス導入加速事業）",
-      "institution": "令和８年度ハイブリッド連節バス導入支援事業",
+      "institution": null,
       "prefecture": "全国",
       "employeeMax": null,
       "employeeMin": null,
@@ -1186,7 +1142,7 @@
     {
       "id": "a0WJ200000CDdNtMAL",
       "title": "令和８年度障害者施設等物価高騰緊急対策事業",
-      "institution": "障害者施設等物価高騰緊急対策事業",
+      "institution": null,
       "prefecture": "東京都",
       "employeeMax": null,
       "employeeMin": null,
@@ -1304,22 +1260,6 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYkCMAX"
     },
     {
-      "id": "a0WJ200000CDYjRMAX",
-      "title": "②化石資源由来プラスチックを代替する再生可能資源由来素材 の省CO2型製造設備導入事業（バリューチェーン）【令和８年度第５次公募】",
-      "institution": "プラスチック資源・金属資源等のバリューチェーン脱炭素化 のための高度化設備導入等促進事業",
-      "prefecture": "全国",
-      "employeeMax": null,
-      "employeeMin": null,
-      "employeeLimitText": "従業員数の制約なし",
-      "maxAmount": 7297000000,
-      "acceptanceStart": "2026-12-15T02:00:00.000Z",
-      "acceptanceEnd": "2027-02-15T03:00:00.000Z",
-      "purposes": [
-        "equipment"
-      ],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYjRMAX"
-    },
-    {
       "id": "a0WJ200000CDYkHMAX",
       "title": "④リチウム蓄電池リサイクル設備導入事業（バリューチェーン）【令和８年度第５次公募】",
       "institution": "プラスチック資源・金属資源等のバリューチェーン脱炭素化 のための高度化設備導入等促進事業",
@@ -1336,22 +1276,6 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYkHMAX"
     },
     {
-      "id": "a0WJ200000CDYk0MAH",
-      "title": "⑤金属破砕・選別設備導入事業（バリューチェーン）【第８年度第５次公募】",
-      "institution": "プラスチック資源・金属資源等のバリューチェーン脱炭素化 のための高度化設備導入等促進事業",
-      "prefecture": "全国",
-      "employeeMax": null,
-      "employeeMin": null,
-      "employeeLimitText": "従業員数の制約なし",
-      "maxAmount": 7297000000,
-      "acceptanceStart": "2026-12-15T02:00:00.000Z",
-      "acceptanceEnd": "2027-02-15T03:00:00.000Z",
-      "purposes": [
-        "equipment"
-      ],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYk0MAH"
-    },
-    {
       "id": "a0WJ200000CDYiwMAH",
       "title": "①省CO2型プラスチック高度リサイクル設備導入事業（バリューチェーン）【令和８年度５次公募】",
       "institution": "プラスチック資源・金属資源等のバリューチェーン脱炭素化 のための高度化設備導入等促進事業",
@@ -1366,6 +1290,38 @@
         "equipment"
       ],
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYiwMAH"
+    },
+    {
+      "id": "a0WJ200000CDYjRMAX",
+      "title": "②化石資源由来プラスチックを代替する再生可能資源由来素材 の省CO2型製造設備導入事業（バリューチェーン）【令和８年度第５次公募】",
+      "institution": "プラスチック資源・金属資源等のバリューチェーン脱炭素化 のための高度化設備導入等促進事業",
+      "prefecture": "全国",
+      "employeeMax": null,
+      "employeeMin": null,
+      "employeeLimitText": "従業員数の制約なし",
+      "maxAmount": 7297000000,
+      "acceptanceStart": "2026-12-15T02:00:00.000Z",
+      "acceptanceEnd": "2027-02-15T03:00:00.000Z",
+      "purposes": [
+        "equipment"
+      ],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYjRMAX"
+    },
+    {
+      "id": "a0WJ200000CDYk0MAH",
+      "title": "⑤金属破砕・選別設備導入事業（バリューチェーン）【第８年度第５次公募】",
+      "institution": "プラスチック資源・金属資源等のバリューチェーン脱炭素化 のための高度化設備導入等促進事業",
+      "prefecture": "全国",
+      "employeeMax": null,
+      "employeeMin": null,
+      "employeeLimitText": "従業員数の制約なし",
+      "maxAmount": 7297000000,
+      "acceptanceStart": "2026-12-15T02:00:00.000Z",
+      "acceptanceEnd": "2027-02-15T03:00:00.000Z",
+      "purposes": [
+        "equipment"
+      ],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYk0MAH"
     },
     {
       "id": "a0WfQ000004PoIfUAK",
@@ -1548,6 +1504,22 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003ps4fUAA"
     },
     {
+      "id": "a0WJ200000CDap3MAD",
+      "title": "令和8年度　育児・介護との両立のためのテレワーク活用促進奨励金",
+      "institution": null,
+      "prefecture": "東京都",
+      "employeeMax": 300,
+      "employeeMin": null,
+      "employeeLimitText": "300名以下",
+      "maxAmount": 300000,
+      "acceptanceStart": "2026-06-15T00:00:00.000Z",
+      "acceptanceEnd": "2027-02-26T14:59:00.000Z",
+      "purposes": [
+        "worklife"
+      ],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDap3MAD"
+    },
+    {
       "id": "a0WJ200000CDdemMAD",
       "title": "令和８年度東京都介護老人保健施設等整備資金利子補給補助金①",
       "institution": "東京都介護老人保健施設等整備資金利子補給事業",
@@ -1628,20 +1600,18 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004RFGnUAO"
     },
     {
-      "id": "a0WJ200000CDap3MAD",
-      "title": "令和8年度　育児・介護との両立のためのテレワーク活用促進奨励金",
-      "institution": "令和8年度　育児・介護との両立のためのテレワーク活用促進奨励事業",
+      "id": "a0WfQ000004SNKLUA4",
+      "title": "令和８年度医療機関診療情報サイバーセキュリティ対策支援事業（事業拡充用）",
+      "institution": "医療機関診療情報サイバーセキュリティ対策支援事業",
       "prefecture": "東京都",
-      "employeeMax": 300,
+      "employeeMax": null,
       "employeeMin": null,
-      "employeeLimitText": "300名以下",
-      "maxAmount": 300000,
-      "acceptanceStart": "2026-06-15T00:00:00.000Z",
+      "employeeLimitText": "従業員数の制約なし",
+      "maxAmount": 0,
+      "acceptanceStart": "2026-12-17T03:00:00.000Z",
       "acceptanceEnd": "2027-02-26T14:59:00.000Z",
-      "purposes": [
-        "worklife"
-      ],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDap3MAD"
+      "purposes": [],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004SNKLUA4"
     },
     {
       "id": "a0WJ200000CDXk9MAH",
@@ -1744,6 +1714,20 @@
         "equipment"
       ],
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYUVMA5"
+    },
+    {
+      "id": "a0WJ200000CDY6GMAX",
+      "title": "川越市中小企業者等物価高騰対策経営改善支援金",
+      "institution": null,
+      "prefecture": "埼玉県",
+      "employeeMax": null,
+      "employeeMin": null,
+      "employeeLimitText": "従業員数の制約なし",
+      "maxAmount": 100000,
+      "acceptanceStart": "2026-05-10T23:30:00.000Z",
+      "acceptanceEnd": "2027-03-01T08:15:00.000Z",
+      "purposes": [],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY6GMAX"
     },
     {
       "id": "a0WJ200000CDa42MAD",
@@ -2139,6 +2123,20 @@
       "acceptanceEnd": "2027-03-31T08:00:00.000Z",
       "purposes": [],
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003CWvFUAW"
+    },
+    {
+      "id": "a0WJ200000CDYCrMAP",
+      "title": "【内閣府】地方創生に資する利子補給制度（金融支援）",
+      "institution": null,
+      "prefecture": "全国",
+      "employeeMax": null,
+      "employeeMin": null,
+      "employeeLimitText": "従業員数の制約なし",
+      "maxAmount": 0,
+      "acceptanceStart": "2026-03-27T00:00:00.000Z",
+      "acceptanceEnd": "2027-03-31T08:00:00.000Z",
+      "purposes": [],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYCrMAP"
     },
     {
       "id": "a0WJ200000CDY9gMAH",
@@ -2762,6 +2760,38 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDbHxMAL"
     },
     {
+      "id": "a0WJ200000CDYnpMAH",
+      "title": "令和8年度 バス事業者人材開発支援奨励金",
+      "institution": null,
+      "prefecture": "東京都",
+      "employeeMax": 300,
+      "employeeMin": null,
+      "employeeLimitText": "300名以下",
+      "maxAmount": 1900000,
+      "acceptanceStart": "2026-05-29T05:00:00.000Z",
+      "acceptanceEnd": "2027-03-31T14:59:00.000Z",
+      "purposes": [
+        "sales"
+      ],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYnpMAH"
+    },
+    {
+      "id": "a0WfQ00000458U5UAI",
+      "title": "令和８年度介護支援専門員再就業等支援事業の実施に伴う介護と仕事の両立支援制度整備奨励金",
+      "institution": null,
+      "prefecture": "東京都",
+      "employeeMax": 300,
+      "employeeMin": null,
+      "employeeLimitText": "300名以下",
+      "maxAmount": 1000000,
+      "acceptanceStart": "2026-10-28T06:35:00.000Z",
+      "acceptanceEnd": "2027-03-31T14:59:00.000Z",
+      "purposes": [
+        "worklife"
+      ],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ00000458U5UAI"
+    },
+    {
       "id": "a0WJ200000CDOsKMAX",
       "title": "携帯電話等エリア整備事業",
       "institution": null,
@@ -2788,38 +2818,6 @@
       "acceptanceEnd": "2027-03-31T14:59:00.000Z",
       "purposes": [],
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY2OMAX"
-    },
-    {
-      "id": "a0WfQ00000458U5UAI",
-      "title": "令和８年度介護支援専門員再就業等支援事業の実施に伴う介護と仕事の両立支援制度整備奨励金",
-      "institution": "居宅介護支援事業所再就業等支援事業（介護と仕事の両立支援奨励金）",
-      "prefecture": "東京都",
-      "employeeMax": 300,
-      "employeeMin": null,
-      "employeeLimitText": "300名以下",
-      "maxAmount": 1000000,
-      "acceptanceStart": "2026-10-28T06:35:00.000Z",
-      "acceptanceEnd": "2027-03-31T14:59:00.000Z",
-      "purposes": [
-        "worklife"
-      ],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ00000458U5UAI"
-    },
-    {
-      "id": "a0WJ200000CDYnpMAH",
-      "title": "令和8年度 バス事業者人材開発支援奨励金",
-      "institution": "バス事業者人材開発支援奨励金",
-      "prefecture": "東京都",
-      "employeeMax": 300,
-      "employeeMin": null,
-      "employeeLimitText": "300名以下",
-      "maxAmount": 1900000,
-      "acceptanceStart": "2026-05-29T05:00:00.000Z",
-      "acceptanceEnd": "2027-03-31T14:59:00.000Z",
-      "purposes": [
-        "sales"
-      ],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYnpMAH"
     },
     {
       "id": "a0W2x000003QZLqEAO",
@@ -2998,6 +2996,34 @@
         "equipment"
       ],
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdtMMAT"
+    },
+    {
+      "id": "a0WJ200000CDeSvMAL",
+      "title": "女性活躍情報公開促進奨励金　実績報告",
+      "institution": null,
+      "prefecture": "東京都",
+      "employeeMax": 100,
+      "employeeMin": null,
+      "employeeLimitText": "100名以下",
+      "maxAmount": 200000,
+      "acceptanceStart": "2026-10-01T00:00:00.000Z",
+      "acceptanceEnd": "2028-03-31T14:59:00.000Z",
+      "purposes": [],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDeSvMAL"
+    },
+    {
+      "id": "a0WJ200000CDeSyMAL",
+      "title": "女性の活躍推進に向けた職場環境改善奨励金　実績報告",
+      "institution": null,
+      "prefecture": "東京都",
+      "employeeMax": 300,
+      "employeeMin": null,
+      "employeeLimitText": "300名以下",
+      "maxAmount": 1800000,
+      "acceptanceStart": "2026-10-01T00:00:00.000Z",
+      "acceptanceEnd": "2028-03-31T14:59:00.000Z",
+      "purposes": [],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDeSyMAL"
     },
     {
       "id": "a0WJ200000CDeYjMAL",
