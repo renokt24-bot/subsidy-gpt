@@ -1,85 +1,9 @@
 {
   "source": "jGrants (Jグランツ) 公開API",
   "sourceUrl": "https://www.jgrants-portal.go.jp/",
-  "updatedAt": "2026-12-18T00:19:52.381Z",
-  "count": 232,
+  "updatedAt": "2026-12-19T00:12:34.372Z",
+  "count": 227,
   "subsidies": [
-    {
-      "id": "a0WJ200000CDYC7MAP",
-      "title": "【令和８年度】ＰＣＢ汚染変圧器高効率化補助金",
-      "institution": "令和８年度ＰＣＢ汚染変圧器高効率化補助金",
-      "prefecture": "全国",
-      "employeeMax": null,
-      "employeeMin": null,
-      "employeeLimitText": "従業員数の制約なし",
-      "maxAmount": 1000000,
-      "acceptanceStart": "2026-05-11T01:00:00.000Z",
-      "acceptanceEnd": "2026-12-18T06:00:00.000Z",
-      "purposes": [],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYC7MAP"
-    },
-    {
-      "id": "a0WJ200000CDdicMAD",
-      "title": "【徳島県】令和８年度_中小企業等海外展開支援事業費補助金（海外出願支援事業）",
-      "institution": "中小企業等海外展開支援事業費補助金（海外出願支援事業）",
-      "prefecture": "徳島県",
-      "employeeMax": 300,
-      "employeeMin": null,
-      "employeeLimitText": "300名以下",
-      "maxAmount": 3000000,
-      "acceptanceStart": "2026-06-01T00:00:00.000Z",
-      "acceptanceEnd": "2026-12-18T08:00:00.000Z",
-      "purposes": [
-        "sales"
-      ],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdicMAD"
-    },
-    {
-      "id": "a0WJ200000CDYBxMAP",
-      "title": "INPIT事業再編計画支援事業補助金（令和８年度）",
-      "institution": "INPIT事業再編計画支援事業補助金",
-      "prefecture": "全国",
-      "employeeMax": null,
-      "employeeMin": 901,
-      "employeeLimitText": "901名以上",
-      "maxAmount": 6500000,
-      "acceptanceStart": "2026-04-01T01:00:00.000Z",
-      "acceptanceEnd": "2026-12-18T08:00:00.000Z",
-      "purposes": [
-        "it"
-      ],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYBxMAP"
-    },
-    {
-      "id": "a0WfQ000003wLYbUAM",
-      "title": "令和８年度　宿泊事業者向け省力化推進事業補助金",
-      "institution": "令和８年度　宿泊事業者向け省力化推進事業",
-      "prefecture": "東京都",
-      "employeeMax": null,
-      "employeeMin": null,
-      "employeeLimitText": "従業員数の制約なし",
-      "maxAmount": 8000000,
-      "acceptanceStart": "2026-11-19T15:00:00.000Z",
-      "acceptanceEnd": "2026-12-18T14:59:00.000Z",
-      "purposes": [],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003wLYbUAM"
-    },
-    {
-      "id": "a0WfQ000004BTqnUAG",
-      "title": "令和８年度在宅医療現場における防犯機器等導入支援事業",
-      "institution": "在宅医療現場における防犯機器等導入支援事業",
-      "prefecture": "東京都",
-      "employeeMax": null,
-      "employeeMin": null,
-      "employeeLimitText": "従業員数の制約なし",
-      "maxAmount": 50000,
-      "acceptanceStart": "2026-11-23T15:00:00.000Z",
-      "acceptanceEnd": "2026-12-19T00:00:00.000Z",
-      "purposes": [
-        "equipment"
-      ],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004BTqnUAG"
-    },
     {
       "id": "a0WfQ000003xRGzUAM",
       "title": "【令和９年度・第１回】INPIT外国出願補助金",
