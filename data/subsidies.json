@@ -1,8 +1,8 @@
 {
   "source": "jGrants (Jグランツ) 公開API",
   "sourceUrl": "https://www.jgrants-portal.go.jp/",
-  "updatedAt": "2026-12-19T23:47:24.763Z",
-  "count": 227,
+  "updatedAt": "2026-12-21T00:17:50.472Z",
+  "count": 228,
   "subsidies": [
     {
       "id": "a0WfQ000003xRGzUAM",
@@ -276,6 +276,22 @@
       "acceptanceEnd": "2026-12-25T14:59:00.000Z",
       "purposes": [],
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdfpMAD"
+    },
+    {
+      "id": "a0WfQ000004BTqnUAG",
+      "title": "令和８年度在宅医療現場における防犯機器等導入支援事業",
+      "institution": "在宅医療現場における防犯機器等導入支援事業",
+      "prefecture": "東京都",
+      "employeeMax": null,
+      "employeeMin": null,
+      "employeeLimitText": "従業員数の制約なし",
+      "maxAmount": 50000,
+      "acceptanceStart": "2026-11-23T15:00:00.000Z",
+      "acceptanceEnd": "2026-12-26T00:00:00.000Z",
+      "purposes": [
+        "equipment"
+      ],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004BTqnUAG"
     },
     {
       "id": "a0WfQ000003qLZhUAM",
