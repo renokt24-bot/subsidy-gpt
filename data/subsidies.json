@@ -1,25 +1,9 @@
 {
   "source": "jGrants (Jグランツ) 公開API",
   "sourceUrl": "https://www.jgrants-portal.go.jp/",
-  "updatedAt": "2026-12-21T00:17:50.472Z",
-  "count": 228,
+  "updatedAt": "2026-12-22T02:35:50.400Z",
+  "count": 229,
   "subsidies": [
-    {
-      "id": "a0WfQ000003xRGzUAM",
-      "title": "【令和９年度・第１回】INPIT外国出願補助金",
-      "institution": "INPIT外国出願補助金",
-      "prefecture": "全国",
-      "employeeMax": 300,
-      "employeeMin": null,
-      "employeeLimitText": "300名以下",
-      "maxAmount": 3000000,
-      "acceptanceStart": "2026-11-30T01:00:00.000Z",
-      "acceptanceEnd": "2026-12-21T08:00:00.000Z",
-      "purposes": [
-        "it"
-      ],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003xRGzUAM"
-    },
     {
       "id": "a0WfQ0000043Od4UAE",
       "title": "「ポスト5G情報通信システム基盤強化研究開発事業（社会課題解決に向けた量子コンピュータ次世代機開発・実証の加速）」（b-2：人材育成）の追加公募",
@@ -523,6 +507,20 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDQuHMAX"
     },
     {
+      "id": "a0WJ200000CDWZ9MAP",
+      "title": "令和７年度補正予算　商用車等の電動化促進事業",
+      "institution": "脱炭素成長型経済構造移行推進対策費補助金",
+      "prefecture": "全国",
+      "employeeMax": null,
+      "employeeMin": null,
+      "employeeLimitText": "従業員数の制約なし",
+      "maxAmount": 17500000000,
+      "acceptanceStart": "2026-04-24T05:00:00.000Z",
+      "acceptanceEnd": "2026-12-31T14:59:00.000Z",
+      "purposes": [],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDWZ9MAP"
+    },
+    {
       "id": "a0WJ200000CDaTCMA1",
       "title": "令和８年_設備投資_事業化状況報告",
       "institution": null,
@@ -711,20 +709,6 @@
         "training"
       ],
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDe4nMAD"
-    },
-    {
-      "id": "a0WJ200000CDWZ9MAP",
-      "title": "令和７年度補正予算　商用車等の電動化促進事業",
-      "institution": "脱炭素成長型経済構造移行推進対策費補助金",
-      "prefecture": "全国",
-      "employeeMax": null,
-      "employeeMin": null,
-      "employeeLimitText": "従業員数の制約なし",
-      "maxAmount": 17500000000,
-      "acceptanceStart": "2026-04-24T05:00:00.000Z",
-      "acceptanceEnd": "2027-01-15T14:59:00.000Z",
-      "purposes": [],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDWZ9MAP"
     },
     {
       "id": "a0WfQ000004HcxpUAC",
@@ -2051,6 +2035,22 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdtHMAT"
     },
     {
+      "id": "a0WfQ000004YQPBUA4",
+      "title": "旭川市 IT・デザイン関連企業 進出支援補助金",
+      "institution": "旭川市 IT・デザイン関連企業 進出支援補助金",
+      "prefecture": "北海道",
+      "employeeMax": null,
+      "employeeMin": null,
+      "employeeLimitText": "従業員数の制約なし",
+      "maxAmount": 0,
+      "acceptanceStart": "2026-04-01T00:00:00.000Z",
+      "acceptanceEnd": "2027-03-31T08:00:00.000Z",
+      "purposes": [
+        "it"
+      ],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004YQPBUA4"
+    },
+    {
       "id": "a0WfQ000003CWvFUAW",
       "title": "燃料電池フォークリフト実装支援事業助成金",
       "institution": "燃料電池フォークリフト実装支援事業助成金",
@@ -2904,6 +2904,20 @@
         "training"
       ],
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003n4bqUAA"
+    },
+    {
+      "id": "a0WfQ000004YQ93UAG",
+      "title": "【北海道旭川市】旭川市工業等振興促進条例に基づく助成等",
+      "institution": "【北海道旭川市】旭川市工業等振興促進条例に基づく助成等",
+      "prefecture": "北海道",
+      "employeeMax": null,
+      "employeeMin": null,
+      "employeeLimitText": "従業員数の制約なし",
+      "maxAmount": 0,
+      "acceptanceStart": "2026-12-03T00:00:00.000Z",
+      "acceptanceEnd": "2027-09-30T08:00:00.000Z",
+      "purposes": [],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004YQ93UAG"
     },
     {
       "id": "a0WJ2000000pSPQMA2",
