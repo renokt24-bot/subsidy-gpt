@@ -1,27 +1,9 @@
 {
   "source": "jGrants (Jグランツ) 公開API",
   "sourceUrl": "https://www.jgrants-portal.go.jp/",
-  "updatedAt": "2026-12-22T02:35:50.400Z",
-  "count": 229,
+  "updatedAt": "2026-12-23T01:09:37.845Z",
+  "count": 228,
   "subsidies": [
-    {
-      "id": "a0WfQ0000043Od4UAE",
-      "title": "「ポスト5G情報通信システム基盤強化研究開発事業（社会課題解決に向けた量子コンピュータ次世代機開発・実証の加速）」（b-2：人材育成）の追加公募",
-      "institution": "ポスト５Ｇ情報通信システム基盤強化研究開発事業",
-      "prefecture": "全国",
-      "employeeMax": null,
-      "employeeMin": null,
-      "employeeLimitText": "従業員数の制約なし",
-      "maxAmount": 0,
-      "acceptanceStart": "2026-11-20T01:00:00.000Z",
-      "acceptanceEnd": "2026-12-22T03:00:00.000Z",
-      "purposes": [
-        "it",
-        "sales",
-        "training"
-      ],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000043Od4UAE"
-    },
     {
       "id": "a0WfQ000003cAFxUAM",
       "title": "交通システムの省CO2 化に向けた設備整備事業（鉄道事業等におけるネットワーク型低炭素化促進事業）（三次公募）",
