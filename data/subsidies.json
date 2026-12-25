@@ -1,25 +1,9 @@
 {
   "source": "jGrants (Jグランツ) 公開API",
   "sourceUrl": "https://www.jgrants-portal.go.jp/",
-  "updatedAt": "2026-12-24T01:15:31.294Z",
-  "count": 226,
+  "updatedAt": "2026-12-25T01:10:24.010Z",
+  "count": 229,
   "subsidies": [
-    {
-      "id": "a0WJ200000CDa1bMAD",
-      "title": "令和８年度 脱炭素成長型経済構造移行推進対策費補助金 （業務用建築物の脱炭素改修加速化事業）",
-      "institution": "脱炭素成長型経済構造移行推進対策費補助金（業務用建築物の脱炭素改修加速化事業）",
-      "prefecture": "全国",
-      "employeeMax": null,
-      "employeeMin": null,
-      "employeeLimitText": "従業員数の制約なし",
-      "maxAmount": 1000000000,
-      "acceptanceStart": "2026-06-04T01:00:00.000Z",
-      "acceptanceEnd": "2026-12-24T14:59:00.000Z",
-      "purposes": [
-        "equipment"
-      ],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDa1bMAD"
-    },
     {
       "id": "a0WJ200000CDddZMAT",
       "title": "【福岡県宗像市】令和8年度 食のまち宗像推進補助金",
@@ -93,20 +77,6 @@
         "sales"
       ],
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000041oIDUAY"
-    },
-    {
-      "id": "a0WJ200000CDY2TMAX",
-      "title": "既存住宅流通活性化緊急促進事業",
-      "institution": null,
-      "prefecture": "北海道 / 宮城県 / 茨城県 / 埼玉県 / 千葉県 / 東京都 / 神奈川県 / 愛知県 / 滋賀県 / 京都府 / 大阪府 / 兵庫県 / 広島県 / 福岡県 / 佐賀県",
-      "employeeMax": null,
-      "employeeMin": null,
-      "employeeLimitText": "従業員数の制約なし",
-      "maxAmount": 158000000,
-      "acceptanceStart": "2026-03-23T01:00:00.000Z",
-      "acceptanceEnd": "2026-12-25T08:00:00.000Z",
-      "purposes": [],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY2TMAX"
     },
     {
       "id": "a0WJ200000CDddWMAT",
@@ -705,6 +675,48 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004LT4jUAG"
     },
     {
+      "id": "a0WfQ000004gVI2UAM",
+      "title": "令和９年１月募集　緊急強化BCP実践促進助成金",
+      "institution": "BCP実践促進助成金",
+      "prefecture": "茨城県 / 栃木県 / 群馬県 / 埼玉県 / 千葉県 / 東京都 / 神奈川県 / 山梨県",
+      "employeeMax": null,
+      "employeeMin": null,
+      "employeeLimitText": "従業員数の制約なし",
+      "maxAmount": 5000000,
+      "acceptanceStart": "2026-12-25T00:00:00.000Z",
+      "acceptanceEnd": "2027-01-27T08:00:00.000Z",
+      "purposes": [],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004gVI2UAM"
+    },
+    {
+      "id": "a0WfQ000004gVI1UAM",
+      "title": "令和９年１月募集　緊急強化BCP実践促進助成金 連携型",
+      "institution": "BCP実践促進助成金(連携型）",
+      "prefecture": "茨城県 / 栃木県 / 群馬県 / 埼玉県 / 千葉県 / 東京都 / 神奈川県 / 山梨県",
+      "employeeMax": null,
+      "employeeMin": null,
+      "employeeLimitText": "従業員数の制約なし",
+      "maxAmount": 10000000,
+      "acceptanceStart": "2026-12-25T00:00:00.000Z",
+      "acceptanceEnd": "2027-01-27T08:00:00.000Z",
+      "purposes": [],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004gVI1UAM"
+    },
+    {
+      "id": "a0WfQ000004gVI3UAM",
+      "title": "令和９年１月募集　サイバーセキュリティ緊急対策促進助成金",
+      "institution": "サイバーセキュリティ対策促進助成金",
+      "prefecture": "茨城県 / 栃木県 / 群馬県 / 埼玉県 / 千葉県 / 東京都 / 神奈川県 / 山梨県",
+      "employeeMax": null,
+      "employeeMin": null,
+      "employeeLimitText": "従業員数の制約なし",
+      "maxAmount": 7000000,
+      "acceptanceStart": "2026-12-25T00:00:00.000Z",
+      "acceptanceEnd": "2027-01-27T08:00:00.000Z",
+      "purposes": [],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004gVI3UAM"
+    },
+    {
       "id": "a0WJ200000CDYq2MAH",
       "title": "高度安全機械等導入支援補助金",
       "institution": "高度安全機械等導入支援補助金",
@@ -791,6 +803,20 @@
       "acceptanceEnd": "2027-01-29T08:00:00.000Z",
       "purposes": [],
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0W5h00000ZuemGEAR"
+    },
+    {
+      "id": "a0WJ200000CDY2TMAX",
+      "title": "既存住宅流通活性化緊急促進事業",
+      "institution": null,
+      "prefecture": "北海道 / 宮城県 / 茨城県 / 埼玉県 / 千葉県 / 東京都 / 神奈川県 / 愛知県 / 滋賀県 / 京都府 / 大阪府 / 兵庫県 / 広島県 / 福岡県 / 佐賀県",
+      "employeeMax": null,
+      "employeeMin": null,
+      "employeeLimitText": "従業員数の制約なし",
+      "maxAmount": 158000000,
+      "acceptanceStart": "2026-03-23T01:00:00.000Z",
+      "acceptanceEnd": "2027-01-29T08:00:00.000Z",
+      "purposes": [],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY2TMAX"
     },
     {
       "id": "a0WfQ000004WLztUAG",
@@ -2721,6 +2747,20 @@
       "acceptanceEnd": "2027-03-31T14:59:00.000Z",
       "purposes": [],
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0W2x000003QZLqEAO"
+    },
+    {
+      "id": "a0WfQ000004U5zFUAS",
+      "title": "令和８年度勤務環境改善体制医師派遣等推進事業",
+      "institution": "勤務環境改善医師派遣等推進事業",
+      "prefecture": "東京都",
+      "employeeMax": null,
+      "employeeMin": null,
+      "employeeLimitText": "従業員数の制約なし",
+      "maxAmount": 0,
+      "acceptanceStart": "2026-12-04T00:00:00.000Z",
+      "acceptanceEnd": "2027-03-31T14:59:00.000Z",
+      "purposes": [],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004U5zFUAS"
     },
     {
       "id": "a0WJ200000CDdL9MAL",
